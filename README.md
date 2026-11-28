@@ -4,7 +4,7 @@
 ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-2.x-017CEE?logo=apacheairflow&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-ETL-150458?logo=pandas&logoColor=white)
 ![Operator](https://img.shields.io/badge/Operator-PythonOperator-orange)
-![Tests](https://img.shields.io/badge/tests-11%20passing-brightgreen)
+[![CI](https://github.com/SaBuMa/toll-data-etl-python-operator/actions/workflows/ci.yml/badge.svg)](https://github.com/SaBuMa/toll-data-etl-python-operator/actions/workflows/ci.yml)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
 An **Apache Airflow ETL pipeline** written entirely with **`PythonOperator`** and **pandas**.
@@ -92,7 +92,7 @@ flowchart LR
 
 ```
 toll-data-etl-python-operator/
-├── dags/
+├── dag/
 │   ├── submission/
 │   │   └── ETL_toll_data.py            # Course version: sequential, run in Airflow ✅
 │   └── enhanced/
@@ -185,9 +185,9 @@ sudo chmod -R 777 /home/project/airflow/dags/python_etl
 
 **2. Deploy the DAG**
 ```bash
-cp dags/submission/ETL_toll_data.py /home/project/airflow/dags/
+cp dag/submission/ETL_toll_data.py /home/project/airflow/dags/
 # or the enhanced version:
-cp dags/enhanced/ETL_toll_data_enhanced.py /home/project/airflow/dags/
+cp dag/enhanced/ETL_toll_data_enhanced.py /home/project/airflow/dags/
 ```
 
 **3. Check it loads and run it once**

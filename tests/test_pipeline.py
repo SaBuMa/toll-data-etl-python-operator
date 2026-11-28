@@ -23,7 +23,7 @@ from unittest import mock
 import pandas as pd
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DAG_FILE = os.path.join(ROOT, "dags", "enhanced", "ETL_toll_data_enhanced.py")
+DAG_FILE = os.path.join(ROOT, "dag", "enhanced", "ETL_toll_data_enhanced.py")
 
 
 # ---------------------------------------------------------------------------
